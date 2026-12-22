@@ -1,7 +1,8 @@
+import type { Contribution } from "../types";
 import stackoverflowLogo from "../../../assets/images/logos/stackoverflow.png";
 import githubLogo from "../../../assets/images/logos/github.svg";
 
-export const CONTRIBUTIONS = [
+export const CONTRIBUTIONS: Contribution[] = [
   {
     title: "Stackoverflow",
     description:

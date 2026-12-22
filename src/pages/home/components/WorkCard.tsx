@@ -1,7 +1,12 @@
 import StoreLinks from "./StoreLinks";
 import styles from "../styles/home.module.css";
+import type { SelectedWork } from "../types";
 
-export default function WorkCard({ work }) {
+interface WorkCardProps {
+  work: SelectedWork;
+}
+
+export default function WorkCard({ work }: WorkCardProps) {
   const {
     title,
     description,

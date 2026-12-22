@@ -1,7 +1,12 @@
 import ExternalLink from "../../../components/ui/ExternalLink";
 import styles from "../styles/home.module.css";
+import type { OtherProject } from "../types";
 
-export default function ProjectCard({ project }) {
+interface ProjectCardProps {
+  project: OtherProject;
+}
+
+export default function ProjectCard({ project }: ProjectCardProps) {
   const { title, description, cover, url, stacks } = project;
 
   return (

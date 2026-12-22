@@ -1,8 +1,9 @@
+import type { OtherProject } from "../types";
 import sinbadaCover from "../../../assets/images/projects/sinbada/cover.png";
 import siinventCover from "../../../assets/images/projects/siinvent/cover.png";
 import gorasCover from "../../../assets/images/projects/goras/cover.png";
 
-export const OTHER_PROJECTS = [
+export const OTHER_PROJECTS: OtherProject[] = [
   {
     title: "SINBADA",
     description: "Inventory system website based on ReactJS and Ruby.",

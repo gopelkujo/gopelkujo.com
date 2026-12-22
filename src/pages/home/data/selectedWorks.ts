@@ -1,3 +1,5 @@
+import type { SelectedWork } from "../types";
+
 import periplusIcon from "../../../assets/images/projects/periplus/icon.jpeg";
 import periplusHome from "../../../assets/images/projects/periplus/home.png";
 import periplusCategory from "../../../assets/images/projects/periplus/category.png";
@@ -27,7 +29,7 @@ import multiPirantiJayaActivity from "../../../assets/images/projects/multi-pira
 import multiPirantiJayaService from "../../../assets/images/projects/multi-piranti-jaya/service.png";
 import multiPirantiJayaContactUs from "../../../assets/images/projects/multi-piranti-jaya/contact-us.png";
 
-export const SELECTED_WORKS = [
+export const SELECTED_WORKS: SelectedWork[] = [
   {
     title: "Periplus",
     description: "Periplus online bookstore, 10k+ total downloads.",
