@@ -1,0 +1,134 @@
+.baseLayout {
+  width: 45rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+  box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  margin: auto;
+  margin-top: 2rem;
+}
+
+.content {
+  width: 100%;
+}
+
+.menuContainer {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 0.8rem 1rem 0.8rem 1rem;
+  background-color: rgba(246, 246, 246, 0.6);
+  border-bottom: 1px solid rgb(229, 229, 229);
+  box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  z-index: 99;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.menuContent {
+  width: 41rem;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin: auto;
+}
+
+.menuContent h1 {
+  color: rgb(49, 115, 237);
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.menuContent ul {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+}
+
+.menuContent ul li {
+  list-style-type: none;
+  margin-left: 1rem;
+}
+
+.menuContent ul li a img {
+  width: 25px;
+  height: 25px;
+  margin-right: 0.3rem;
+}
+
+.menuResumeButton{
+  margin: 0;
+  padding: 8px 16px 8px 16px;
+  background-color: #303030;
+  color: #fafafa;
+  font-size: 16px;
+  font-weight: medium;
+  text-align: center;
+  border-radius: 10px;
+  transition: all 0.3s;
+}
+
+.menuResumeButton:hover {
+  color: #fafafa;
+  opacity: 0.5;
+}
+
+.footer {
+  width: 100%;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer p,
+.footer a {
+  font-size: 16px;
+}
+
+.footerContacts {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  align-items: center;
+  column-gap: 0.5rem;
+}
+
+.footerContacts img {
+  transition: all 0.3s;
+}
+
+.footerContacts img:hover {
+  opacity: 0.5;
+}
+
+/* RESPONSIVE */
+@media only screen and (max-width: 768px) {
+  .baseLayout {
+    width: 95%;
+  }
+
+  .menuContent {
+    width: 95%;
+  }
+}
+
+@media only screen and (max-width: 576px) {
+  .baseLayout {
+    width: 100%;
+    padding: 0;
+  }
+
+  .menuContent {
+    width: 95%;
+  }
+}
