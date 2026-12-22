@@ -1,0 +1,13 @@
+---
+description: Plain CSS Modules and styling conventions
+globs: **/*.css
+alwaysApply: false
+---
+
+# CSS Modules & Styling
+
+- Use plain **CSS Modules** (`*.module.css`) for component/page styles and `src/styles/global.css` for global resets, typography, and design tokens.
+- Do not introduce Tailwind CSS or CSS-in-JS unless explicitly requested.
+- Name stylesheet files in kebab-case (e.g., `home.module.css`, `layout.module.css`).
+- Ensure responsive behavior across mobile, tablet, and desktop viewports.
+- Preserve accessible color contrast and visible `:focus-visible` states for keyboard navigation.

@@ -1,0 +1,27 @@
+---
+description: Core engineering standards, tooling, and verification gate for gopelkujo.com
+alwaysApply: true
+---
+
+# Project Standards
+
+## Tooling & Dependencies
+- Always use **Bun** (`bun install`, `bun run ...`). Never introduce `package-lock.json` or `yarn.lock`.
+- Keep the dependency footprint minimal. Do not add third-party libraries for functionality easily handled by native Web APIs, React, or CSS.
+
+## Architecture & Naming
+- Follow the existing structure: shared primitives in `src/components/ui/`, layout in `src/components/layout/`, page-scoped code in `src/pages/<page>/`.
+- **Components**: PascalCase `.tsx` (`WorkCard.tsx`).
+- **Data / hooks / utils**: camelCase `.ts` (`selectedWorks.ts`).
+- **Folders / CSS / images**: kebab-case (`home.module.css`, `multi-piranti-jaya/`).
+
+## Engineering Discipline
+- Write small, single-responsibility modules with clear, self-documenting names.
+- Never leave dead code, unused imports, `console.log` statements, or commented-out blocks.
+- Keep SEO (`index.html`, `public/robots.txt`, `public/sitemap.xml`) and web performance (lazy-loaded images, minimal JS) in mind.
+
+## Verification Gate
+After substantive edits, verify with:
+```bash
+bun run typecheck && bun run lint && bun run build
+```

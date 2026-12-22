@@ -1,0 +1,28 @@
+---
+description: TypeScript and React 19 conventions for src files
+globs: **/*.{ts,tsx}
+alwaysApply: false
+---
+
+# TypeScript & React Conventions
+
+## TypeScript
+- Respect `tsconfig.json` (`strict: true`, `verbatimModuleSyntax: true`, `noUnusedLocals`, `noUnusedParameters`).
+- Always use `import type` for type-only imports:
+
+```tsx
+// ✅ GOOD
+import type { SelectedWork } from "../types";
+
+// ❌ BAD
+import { SelectedWork } from "../types";
+```
+
+- Avoid `any` and unsafe type assertions (`as`). Prefer explicit interfaces in `types.ts` and narrow types.
+
+## React Components
+- Use named default-exported functional components with explicit `Props` interfaces.
+- Use `ExternalLink` (`src/components/ui/ExternalLink.tsx`) for all external URLs so `target="_blank"` and `rel="noopener noreferrer"` are enforced consistently.
+- Prefer semantic HTML (`<header>`, `<main>`, `<section>`, `<article>`, `<footer>`, `<nav>`).
+- Provide descriptive `alt` text on all `<img>` elements and use `loading="lazy"` for below-the-fold images.
+- Keep data separate from presentation: store portfolio content in `src/pages/<page>/data/*.ts`.
