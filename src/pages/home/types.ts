@@ -25,16 +25,3 @@ export interface OtherProject {
   url: string;
   stacks: string[];
 }
-
-export interface ContributionHighlight {
-  title: string;
-  description: string;
-}
-
-export interface Contribution {
-  title: string;
-  description: string;
-  url: string;
-  logo: string;
-  highlights: ContributionHighlight[];
-}

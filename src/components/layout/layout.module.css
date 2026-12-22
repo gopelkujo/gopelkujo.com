@@ -39,27 +39,36 @@
 }
 
 .menuContent h1 {
-  color: rgb(49, 115, 237);
+  color: #555555;
   font-size: 1rem;
-  font-weight: bold;
+  font-weight: normal;
 }
 
-.menuContent ul {
-  width: 100%;
+.menuLinks {
   display: flex;
   flex-direction: row;
-  justify-content: flex-end;
-}
-
-.menuContent ul li {
+  align-items: center;
+  column-gap: 1rem;
+  margin: 0;
+  padding: 0;
   list-style-type: none;
-  margin-left: 1rem;
 }
 
-.menuContent ul li a img {
-  width: 25px;
-  height: 25px;
-  margin-right: 0.3rem;
+.menuTextLink {
+  font-size: 16px;
+  color: #303030;
+  border-radius: 6px;
+  transition: opacity 0.3s;
+}
+
+.menuTextLink:hover {
+  opacity: 0.5;
+}
+
+.menuTextLink:focus-visible,
+.menuResumeButton:focus-visible {
+  outline: 2px solid rgb(49, 115, 237);
+  outline-offset: 2px;
 }
 
 .menuResumeButton{
@@ -86,29 +95,14 @@
   margin-top: 1rem;
   display: flex;
   flex-direction: row;
-  justify-content: space-between;
+  justify-content: end;
   align-items: center;
 }
 
 .footer p,
 .footer a {
-  font-size: 16px;
-}
-
-.footerContacts {
-  display: flex;
-  flex-direction: row;
-  justify-content: flex-end;
-  align-items: center;
-  column-gap: 0.5rem;
-}
-
-.footerContacts img {
-  transition: all 0.3s;
-}
-
-.footerContacts img:hover {
-  opacity: 0.5;
+  font-size: 12px;
+  color: dimgray;
 }
 
 /* RESPONSIVE */

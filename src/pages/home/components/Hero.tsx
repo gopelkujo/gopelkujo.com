@@ -1,13 +1,14 @@
+import profileImage from "../../../assets/images/profile.jpeg";
 import styles from "../styles/home.module.css";
 
 const GREETING = "Hello, nice to meet you. I am Gopel!";
 
 const INTRODUCTION =
-  "Hey! I'm a front-end web and mobile developer with a passion for turning " +
-  "beautiful designs into user-friendly apps. I really enjoy coding because, " +
-  "let's be real, it just looks cool to me, haha. When I'm not busy with " +
-  "code, you'll probably find me out exploring nature on my motorcycle ─ it's " +
-  "the perfect escape!";
+  "Hey! I'm a software engineer with 3+ years of experience in the IT sector " +
+  "who loves turning ideas and designs into clean, user-friendly apps. I really " +
+  "enjoy coding because, let's be real, it just looks cool to me, haha. When " +
+  "I'm not busy with code, you'll probably find me out exploring nature on my " +
+  "motorcycle ─ it's the perfect escape!";
 
 export default function Hero() {
   return (
@@ -16,7 +17,11 @@ export default function Hero() {
         <span className={styles.greetText}>{GREETING}</span>
         <span className={styles.takeATourText}>{INTRODUCTION}</span>
       </div>
-      <div className={styles.profileImage} />
+      <img
+        src={profileImage}
+        alt="Gopel Kujo"
+        className={styles.profileImage}
+      />
     </section>
   );
 }
