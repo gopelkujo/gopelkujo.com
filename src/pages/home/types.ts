@@ -27,8 +27,6 @@ export interface OtherProject {
   title: string;
   description: string;
   cover: string;
-  url: string;
-  stacks: string[];
 }
 
 export interface FaqItem {

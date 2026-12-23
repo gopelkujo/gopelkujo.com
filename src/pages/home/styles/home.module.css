@@ -334,6 +334,70 @@
   font-size: 1rem;
 }
 
+.projectsSection {
+  margin: 0 1rem 2rem 1rem;
+}
+
+.projectsHeading {
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: #111111;
+  margin-bottom: 1rem;
+}
+
+.projectsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.875rem;
+}
+
+.projectCard {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1rem;
+  border-radius: 12px;
+  background-color: #f5f5f4;
+  border: 1px solid #ececeb;
+  row-gap: 1rem;
+}
+
+.projectCardBody {
+  display: flex;
+  flex-direction: column;
+}
+
+.projectCardTitle {
+  font-size: 14px;
+  font-weight: 600;
+  color: #111111;
+  line-height: 1.4;
+}
+
+.projectCardDesc {
+  margin-top: 0.25rem;
+  font-size: 13px;
+  font-weight: 300;
+  line-height: 1.45;
+  color: #666666;
+}
+
+.projectCardMedia {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #eaeae8;
+}
+
+.projectCardMedia img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  display: block;
+}
+
 .faqSection {
   margin: 3rem 1rem 2rem 1rem;
   display: grid;
@@ -749,6 +813,10 @@
   .faqHeading {
     font-size: 1.5rem;
     margin-bottom: 1rem;
+  }
+
+  .projectsGrid {
+    grid-template-columns: 1fr;
   }
 
   .selectedWorkBoxtitleDesc h1 {

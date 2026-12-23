@@ -1,4 +1,3 @@
-import ExternalLink from "../../../components/ui/ExternalLink";
 import styles from "../styles/home.module.css";
 import type { OtherProject } from "../types";
 
@@ -7,20 +6,17 @@ interface ProjectCardProps {
 }
 
 export default function ProjectCard({ project }: ProjectCardProps) {
-  const { title, description, cover, url, stacks } = project;
+  const { title, description, cover } = project;
 
   return (
-    <ExternalLink href={url}>
-      <div className={styles.projectBox}>
-        <img src={cover} alt={`${title} preview`} loading="lazy" />
-        <h1>{title}</h1>
-        <p>{description}</p>
-        <ul>
-          {stacks.map((stack) => (
-            <li key={stack}>{stack}</li>
-          ))}
-        </ul>
+    <article className={styles.projectCard}>
+      <div className={styles.projectCardBody}>
+        <h3 className={styles.projectCardTitle}>{title}</h3>
+        <p className={styles.projectCardDesc}>{description}</p>
       </div>
-    </ExternalLink>
+      <div className={styles.projectCardMedia}>
+        <img src={cover} alt={`${title} preview`} loading="lazy" />
+      </div>
+    </article>
   );
 }

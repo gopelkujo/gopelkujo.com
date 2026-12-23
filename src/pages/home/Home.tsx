@@ -1,6 +1,5 @@
 import Hero from "./components/Hero";
 import SelectedWorks from "./components/SelectedWorks";
-import OtherProjects from "./components/OtherProjects";
 import Faq from "./components/Faq";
 import styles from "./styles/home.module.css";
 
@@ -9,7 +8,6 @@ export default function Home() {
     <div className={styles.pageContainer}>
       <Hero />
       <SelectedWorks />
-      <OtherProjects />
       <Faq />
     </div>
   );
