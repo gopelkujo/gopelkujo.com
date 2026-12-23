@@ -18,6 +18,11 @@ export interface SelectedWork extends StoreUrls {
   isScreenshotWide?: boolean;
 }
 
+export interface FeaturedWork {
+  video: string;
+  project: SelectedWork;
+}
+
 export interface OtherProject {
   title: string;
   description: string;
