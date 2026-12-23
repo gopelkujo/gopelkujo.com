@@ -48,10 +48,11 @@
 }
 
 .takeATourText {
-  font-size: 1rem;
+  font-size: 0.8rem;
   margin-top: 0.5rem;
   color: rgb(85, 85, 85);
   font-weight: 300;
+  line-height: 1.2rem;
 }
 
 .greetAndTourTextContainer {
