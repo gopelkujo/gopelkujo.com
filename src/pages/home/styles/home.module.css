@@ -58,7 +58,7 @@
 .greetAndTourTextContainer {
   display: flex;
   flex-direction: column;
-  max-width: 80%;
+  max-width: 50%;
 }
 
 /* 
@@ -334,6 +334,145 @@
   font-size: 1rem;
 }
 
+.faqSection {
+  margin: 3rem 1rem 2rem 1rem;
+  display: grid;
+  grid-template-columns: minmax(180px, 210px) 1fr;
+  align-items: start;
+  gap: 2.5rem;
+}
+
+.faqSidebar {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.faqHeading {
+  font-size: 2rem;
+  font-weight: normal;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: #555555;
+  margin-bottom: 1.5rem;
+}
+
+.faqSidebarTitle {
+  font-size: 14px;
+  font-weight: 500;
+  color: #111111;
+  margin-bottom: 0.375rem;
+}
+
+.faqSidebarDesc {
+  font-size: 13px;
+  font-weight: 300;
+  line-height: 1.5;
+  color: #666666;
+  margin-bottom: 0.875rem;
+}
+
+.faqSidebarLink {
+  font-size: 13px;
+  font-weight: 500;
+  color: #111111;
+  transition: opacity 0.2s;
+}
+
+.faqSidebarLink:hover {
+  opacity: 0.6;
+}
+
+.faqSidebarLink:focus-visible {
+  outline: 2px solid rgb(49, 115, 237);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.faqList {
+  display: flex;
+  flex-direction: column;
+}
+
+.faqItem {
+  border-top: 1px solid #eaeaea;
+  padding: 1.25rem 0;
+}
+
+.faqItem:last-child {
+  border-bottom: 1px solid #eaeaea;
+}
+
+.faqQuestion {
+  width: 100%;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  text-align: left;
+  font-family: inherit;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  column-gap: 1rem;
+  font-size: 15px;
+  font-weight: 600;
+  color: #111111;
+}
+
+.faqQuestion::after {
+  content: "+";
+  width: 28px;
+  height: 28px;
+  border: 1px solid #e0e0e0;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 400;
+  color: #666666;
+  flex-shrink: 0;
+  transition: border-color 0.2s, color 0.2s, transform 0.25s ease;
+}
+
+.faqItem[data-open] .faqQuestion::after {
+  content: "−";
+  border-color: #bdbdbd;
+  color: #111111;
+}
+
+.faqQuestion:focus-visible {
+  outline: 2px solid rgb(49, 115, 237);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.faqAnswerWrapper {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition: grid-template-rows 0.25s ease, opacity 0.25s ease;
+}
+
+.faqItem[data-open] .faqAnswerWrapper {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.faqAnswerInner {
+  overflow: hidden;
+}
+
+.faqAnswer {
+  padding-top: 0.75rem;
+  padding-right: 2.5rem;
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 1.6;
+  color: #666666;
+}
+
 .featuredProject {
   margin: 0 1rem 3rem 1rem;
   padding: 1.5rem;
@@ -442,40 +581,6 @@
   flex-wrap: wrap;
 }
 
-.quoteBox {
-  margin-top: 2rem;
-  padding: 1rem;
-  border-radius: 1rem;
-  background-image: linear-gradient(
-    to right,
-    #ff3b3c,
-    #fb1d53,
-    #f10069,
-    #e2007d,
-    #cd0090,
-    #db0288,
-    #e81080,
-    #f31f77,
-    #ff6257,
-    #ff9c45,
-    #fad052,
-    #e1ff85
-  );
-  background-size: 360% 180%;
-  color: white;
-  animation: gradient 10s ease infinite;
-}
-
-.quoteBox p {
-  font-size: 0.8rem;
-  font-weight: normal;
-}
-
-.quoteBox footer {
-  margin-top: 1rem;
-  text-align: end;
-}
-
 .projectContainer {
   display: flex;
   flex-direction: row;
@@ -563,18 +668,6 @@
   margin-right: 8px;
 }
 
-@keyframes gradient {
-  0% {
-    background-position: 0% 50%;
-  }
-  50% {
-    background-position: 100% 50%;
-  }
-  100% {
-    background-position: 0% 50%;
-  }
-}
-
 /* TODO: Implement responsive from big to small */
 /* Medium */
 @media only screen and (max-width: 768px) {
@@ -625,20 +718,6 @@
     justify-content: space-evenly;
   }
 
-  .quoteBox {
-    margin-left: 1rem;
-    margin-right: 1rem;
-  }
-
-  .quoteBox p {
-    font-size: 0.8rem;
-  }
-
-  .quoteBox footer {
-    font-size: 0.8rem;
-    font-weight: 500;
-  }
-
   .selectedWork {
     text-align: left;
     margin-top: 2rem;
@@ -660,6 +739,16 @@
 
   .featuredVideo {
     max-width: 220px;
+  }
+
+  .faqSection {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .faqHeading {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
   }
 
   .selectedWorkBoxtitleDesc h1 {

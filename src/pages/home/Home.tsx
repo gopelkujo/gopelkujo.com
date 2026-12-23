@@ -1,7 +1,7 @@
 import Hero from "./components/Hero";
 import SelectedWorks from "./components/SelectedWorks";
 import OtherProjects from "./components/OtherProjects";
-import Quote from "./components/Quote";
+import Faq from "./components/Faq";
 import styles from "./styles/home.module.css";
 
 export default function Home() {
@@ -10,7 +10,7 @@ export default function Home() {
       <Hero />
       <SelectedWorks />
       <OtherProjects />
-      <Quote />
+      <Faq />
     </div>
   );
 }

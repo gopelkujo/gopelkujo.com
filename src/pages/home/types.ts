@@ -30,3 +30,8 @@ export interface OtherProject {
   url: string;
   stacks: string[];
 }
+
+export interface FaqItem {
+  question: string;
+  answer: string;
+}
