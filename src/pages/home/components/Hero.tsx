@@ -4,8 +4,9 @@ import styles from "../styles/home.module.css";
 const GREETING = "Hello, nice to meet you. I am Gopel!";
 
 const INTRODUCTION =
-  "Hey! I'm a software engineer with 3+ years of experience in the IT sector " +
-  "who loves turning ideas and designs into clean, user-friendly apps. I really " +
+  "Hey! I'm Mochamad Nauval Dwisatya, but my stage name is Gopel Kujo. I'm a " +
+  "software engineer with 3+ years of experience in the IT sector who loves " +
+  "turning ideas and designs into clean, user-friendly apps. I really " +
   "enjoy coding because, let's be real, it just looks cool to me, haha. When " +
   "I'm not busy with code, you'll probably find me out exploring nature on my " +
   "motorcycle ─ it's the perfect escape!";
