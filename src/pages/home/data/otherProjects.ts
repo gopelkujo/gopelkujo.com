@@ -1,5 +1,13 @@
 import type { OtherProject } from "../types";
 
+import sayoApp1 from "../../../assets/images/projects/sayo-app/screen-1.png";
+import sayoApp2 from "../../../assets/images/projects/sayo-app/screen-2.png";
+import sayoApp3 from "../../../assets/images/projects/sayo-app/screen-3.png";
+import sayoApp4 from "../../../assets/images/projects/sayo-app/screen-4.png";
+import sayoApp5 from "../../../assets/images/projects/sayo-app/screen-5.png";
+import sayoApp6 from "../../../assets/images/projects/sayo-app/screen-6.png";
+import sayoApp7 from "../../../assets/images/projects/sayo-app/screen-7.png";
+
 import portalCargo1 from "../../../assets/images/projects/portal-cargo/screen-1.png";
 import portalCargo2 from "../../../assets/images/projects/portal-cargo/screen-2.png";
 import portalCargo3 from "../../../assets/images/projects/portal-cargo/screen-3.png";
@@ -31,6 +39,20 @@ import siinventCover from "../../../assets/images/projects/siinvent/cover.png";
 import gorasCover from "../../../assets/images/projects/goras/cover.png";
 
 export const OTHER_PROJECTS: OtherProject[] = [
+  {
+    title: "Sayo App",
+    description:
+      "AI-powered language learning app with an AI tutor for English, Mandarin, and Cantonese.",
+    images: [
+      { src: sayoApp1, alt: "Sayo App Screen 1" },
+      { src: sayoApp2, alt: "Sayo App Screen 2" },
+      { src: sayoApp3, alt: "Sayo App Screen 3" },
+      { src: sayoApp4, alt: "Sayo App Screen 4" },
+      { src: sayoApp5, alt: "Sayo App Screen 5" },
+      { src: sayoApp6, alt: "Sayo App Screen 6" },
+      { src: sayoApp7, alt: "Sayo App Screen 7" },
+    ],
+  },
   {
     title: "Portal Cargo KAI",
     description:
