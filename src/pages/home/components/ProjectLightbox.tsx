@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import styles from "../styles/home.module.css";
 import type { OtherProject } from "../types";
 
@@ -7,22 +7,45 @@ interface ProjectLightboxProps {
   onClose: () => void;
 }
 
+type Direction = "next" | "prev" | "none";
+
+const CLOSE_DURATION_MS = 180;
+
 export default function ProjectLightbox({
   project,
   onClose,
 }: ProjectLightboxProps) {
   const [index, setIndex] = useState(0);
+  const [direction, setDirection] = useState<Direction>("none");
+  const [isClosing, setIsClosing] = useState(false);
+  const closeTimerRef = useRef<number | null>(null);
   const { title, description, images } = project;
   const hasMultiple = images.length > 1;
   const current = images[index];
 
+  const requestClose = useCallback(() => {
+    if (isClosing) return;
+    setIsClosing(true);
+    closeTimerRef.current = window.setTimeout(onClose, CLOSE_DURATION_MS);
+  }, [isClosing, onClose]);
+
   const showPrev = () => {
+    setDirection("prev");
     setIndex((i) => (i === 0 ? images.length - 1 : i - 1));
   };
 
   const showNext = () => {
+    setDirection("next");
     setIndex((i) => (i === images.length - 1 ? 0 : i + 1));
   };
+
+  useEffect(() => {
+    return () => {
+      if (closeTimerRef.current !== null) {
+        window.clearTimeout(closeTimerRef.current);
+      }
+    };
+  }, []);
 
   useEffect(() => {
     const previousOverflow = document.body.style.overflow;
@@ -30,10 +53,12 @@ export default function ProjectLightbox({
 
     const handleKeyDown = (event: KeyboardEvent) => {
       if (event.key === "Escape") {
-        onClose();
+        requestClose();
       } else if (hasMultiple && event.key === "ArrowLeft") {
+        setDirection("prev");
         setIndex((i) => (i === 0 ? images.length - 1 : i - 1));
       } else if (hasMultiple && event.key === "ArrowRight") {
+        setDirection("next");
         setIndex((i) => (i === images.length - 1 ? 0 : i + 1));
       }
     };
@@ -43,15 +68,23 @@ export default function ProjectLightbox({
       document.body.style.overflow = previousOverflow;
       window.removeEventListener("keydown", handleKeyDown);
     };
-  }, [hasMultiple, images.length, onClose]);
+  }, [hasMultiple, images.length, requestClose]);
+
+  const imageTransitionClass =
+    direction === "next"
+      ? styles.lightboxImageNext
+      : direction === "prev"
+        ? styles.lightboxImagePrev
+        : styles.lightboxImageFade;
 
   return (
     <div
       className={styles.lightboxBackdrop}
+      data-closing={isClosing || undefined}
       role="dialog"
       aria-modal="true"
       aria-label={`${title} gallery`}
-      onClick={onClose}
+      onClick={requestClose}
     >
       <div
         className={styles.lightboxDialog}
@@ -65,7 +98,7 @@ export default function ProjectLightbox({
           <button
             type="button"
             className={styles.lightboxClose}
-            onClick={onClose}
+            onClick={requestClose}
             aria-label="Close gallery"
           >
             &times;
@@ -84,9 +117,10 @@ export default function ProjectLightbox({
             </button>
           )}
           <img
+            key={current.src}
             src={current.src}
             alt={current.alt}
-            className={styles.lightboxImage}
+            className={`${styles.lightboxImage} ${imageTransitionClass}`}
           />
           {hasMultiple && (
             <button
