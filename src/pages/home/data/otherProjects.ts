@@ -24,20 +24,6 @@ import periplusCart from "../../../assets/images/projects/periplus/cart.png";
 import periplusPayment from "../../../assets/images/projects/periplus/payment.png";
 import periplusTransaction from "../../../assets/images/projects/periplus/transaction.png";
 
-import multiPirantiJayaHome1 from "../../../assets/images/projects/multi-piranti-jaya/home-1.png";
-import multiPirantiJayaHome2 from "../../../assets/images/projects/multi-piranti-jaya/home-2.png";
-import multiPirantiJayaHome3 from "../../../assets/images/projects/multi-piranti-jaya/home-3.png";
-import multiPirantiJayaHome4 from "../../../assets/images/projects/multi-piranti-jaya/home-4.png";
-import multiPirantiJayaHome5 from "../../../assets/images/projects/multi-piranti-jaya/home-5.png";
-import multiPirantiJayaAbout from "../../../assets/images/projects/multi-piranti-jaya/about.png";
-import multiPirantiJayaActivity from "../../../assets/images/projects/multi-piranti-jaya/activity.png";
-import multiPirantiJayaService from "../../../assets/images/projects/multi-piranti-jaya/service.png";
-import multiPirantiJayaContactUs from "../../../assets/images/projects/multi-piranti-jaya/contact-us.png";
-
-import sinbadaCover from "../../../assets/images/projects/sinbada/cover.png";
-import siinventCover from "../../../assets/images/projects/siinvent/cover.png";
-import gorasCover from "../../../assets/images/projects/goras/cover.png";
-
 export const OTHER_PROJECTS: OtherProject[] = [
   {
     title: "Sayo App",
@@ -79,36 +65,5 @@ export const OTHER_PROJECTS: OtherProject[] = [
       { src: periplusPayment, alt: "Periplus Payment" },
       { src: periplusTransaction, alt: "Periplus Transaction" },
     ],
-  },
-  {
-    title: "Multi Piranti Jaya",
-    description: "Profile company website of Multi Piranti Jaya.",
-    images: [
-      { src: multiPirantiJayaHome1, alt: "Multi Piranti Jaya Home 1" },
-      { src: multiPirantiJayaHome2, alt: "Multi Piranti Jaya Home 2" },
-      { src: multiPirantiJayaHome3, alt: "Multi Piranti Jaya Home 3" },
-      { src: multiPirantiJayaHome4, alt: "Multi Piranti Jaya Home 4" },
-      { src: multiPirantiJayaHome5, alt: "Multi Piranti Jaya Home 5" },
-      { src: multiPirantiJayaAbout, alt: "Multi Piranti Jaya About" },
-      { src: multiPirantiJayaActivity, alt: "Multi Piranti Jaya Activity" },
-      { src: multiPirantiJayaService, alt: "Multi Piranti Jaya Service" },
-      { src: multiPirantiJayaContactUs, alt: "Multi Piranti Jaya Contact Us" },
-    ],
-  },
-  {
-    title: "SINBADA",
-    description: "Inventory system website based on ReactJS and Ruby.",
-    images: [{ src: sinbadaCover, alt: "SINBADA Preview" }],
-  },
-  {
-    title: "SIINVENT",
-    description: "Inventory system website based on ReactJS and ExpressJS.",
-    images: [{ src: siinventCover, alt: "SIINVENT Preview" }],
-  },
-  {
-    title: "Goras Ludo Games",
-    description:
-      "My team project at first year in college. A board game similar to snakes and ladders.",
-    images: [{ src: gorasCover, alt: "Goras Ludo Games Preview" }],
   },
 ];

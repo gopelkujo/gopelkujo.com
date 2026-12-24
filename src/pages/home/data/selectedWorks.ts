@@ -19,17 +19,6 @@ import humanCapitalNotification from "../../../assets/images/projects/periplus-h
 import humanCapitalProfile from "../../../assets/images/projects/periplus-human-capital/profile.png";
 import humanCapitalDemo from "../../../assets/videos/projects/periplus-human-capital/demo.mp4";
 
-import multiPirantiJayaIcon from "../../../assets/images/projects/multi-piranti-jaya/icon.png";
-import multiPirantiJayaHome1 from "../../../assets/images/projects/multi-piranti-jaya/home-1.png";
-import multiPirantiJayaHome2 from "../../../assets/images/projects/multi-piranti-jaya/home-2.png";
-import multiPirantiJayaHome3 from "../../../assets/images/projects/multi-piranti-jaya/home-3.png";
-import multiPirantiJayaHome4 from "../../../assets/images/projects/multi-piranti-jaya/home-4.png";
-import multiPirantiJayaHome5 from "../../../assets/images/projects/multi-piranti-jaya/home-5.png";
-import multiPirantiJayaAbout from "../../../assets/images/projects/multi-piranti-jaya/about.png";
-import multiPirantiJayaActivity from "../../../assets/images/projects/multi-piranti-jaya/activity.png";
-import multiPirantiJayaService from "../../../assets/images/projects/multi-piranti-jaya/service.png";
-import multiPirantiJayaContactUs from "../../../assets/images/projects/multi-piranti-jaya/contact-us.png";
-
 const PERIPLUS: SelectedWork = {
   title: "Periplus",
   description: "Periplus online bookstore, 10k+ total downloads.",
@@ -66,26 +55,6 @@ export const PERIPLUS_HUMAN_CAPITAL: SelectedWork = {
   ],
 };
 
-const MULTI_PIRANTI_JAYA: SelectedWork = {
-  title: "Multi Piranti Jaya",
-  description: "Profile company website of Multi Piranti Jaya.",
-  icon: multiPirantiJayaIcon,
-  websiteUrl: "https://multipirantijaya.com/",
-  techs: ["React JS", "MUI", "Wordpress", "Javascript"],
-  isScreenshotWide: true,
-  screenshots: [
-    { src: multiPirantiJayaHome1, alt: "Home 1" },
-    { src: multiPirantiJayaHome2, alt: "Home 2" },
-    { src: multiPirantiJayaHome3, alt: "Home 3" },
-    { src: multiPirantiJayaHome4, alt: "Home 4" },
-    { src: multiPirantiJayaHome5, alt: "Home 5" },
-    { src: multiPirantiJayaAbout, alt: "About" },
-    { src: multiPirantiJayaActivity, alt: "Activity" },
-    { src: multiPirantiJayaService, alt: "Service" },
-    { src: multiPirantiJayaContactUs, alt: "Contact Us" },
-  ],
-};
-
 export const FEATURED_WORK: FeaturedWork = {
   video: humanCapitalDemo,
   project: PERIPLUS_HUMAN_CAPITAL,
@@ -94,5 +63,4 @@ export const FEATURED_WORK: FeaturedWork = {
 export const SELECTED_WORKS: SelectedWork[] = [
   PERIPLUS,
   PERIPLUS_HUMAN_CAPITAL,
-  MULTI_PIRANTI_JAYA,
 ];

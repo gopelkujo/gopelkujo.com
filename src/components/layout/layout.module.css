@@ -65,27 +65,9 @@
   opacity: 0.5;
 }
 
-.menuTextLink:focus-visible,
-.menuResumeButton:focus-visible {
+.menuTextLink:focus-visible {
   outline: 2px solid rgb(49, 115, 237);
   outline-offset: 2px;
-}
-
-.menuResumeButton{
-  margin: 0;
-  padding: 8px 16px 8px 16px;
-  background-color: #303030;
-  color: #fafafa;
-  font-size: 16px;
-  font-weight: medium;
-  text-align: center;
-  border-radius: 10px;
-  transition: all 0.3s;
-}
-
-.menuResumeButton:hover {
-  color: #fafafa;
-  opacity: 0.5;
 }
 
 .footer {
@@ -122,7 +104,24 @@
     padding: 0;
   }
 
+  .menuContainer {
+    padding: 0.75rem 1rem;
+  }
+
   .menuContent {
-    width: 95%;
+    width: 100%;
+    column-gap: 0.75rem;
+  }
+
+  .menuContent h1 {
+    font-size: 0.9375rem;
+  }
+
+  .menuLinks {
+    column-gap: 0.75rem;
+  }
+
+  .menuTextLink {
+    font-size: 14px;
   }
 }
