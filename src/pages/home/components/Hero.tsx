@@ -9,8 +9,8 @@ export default function Hero() {
       <div className={styles.greetAndTourTextContainer}>
         <span className={styles.greetText}>{GREETING}</span>
         <span className={styles.takeATourText}>
-          I'm Mochamad Nauval Dwisatya, a software engineer with 3+ years. I
-          like build things that people use.
+          I'm Mochamad Nauval Dwisatya, a software engineer with 3+ years
+          experience. I like build things that people use.
           <br />
           <br />
           Currently work at AAIL.

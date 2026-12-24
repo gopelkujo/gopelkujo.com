@@ -1,9 +1,6 @@
 import { useState } from "react";
-import ExternalLink from "../../../components/ui/ExternalLink";
 import { FAQS } from "../data/faqs";
 import styles from "../styles/home.module.css";
-
-const MAIL_URL = "mailto:mn.dwisatya@gmail.com";
 
 export default function Faq() {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
@@ -25,9 +22,6 @@ export default function Faq() {
           Feel free to reach out anytime — I&apos;m always happy to chat about
           engineering, projects, or new opportunities.
         </p>
-        <ExternalLink href={MAIL_URL} className={styles.faqSidebarLink}>
-          Get in touch &rarr;
-        </ExternalLink>
       </div>
 
       <div className={styles.faqList}>

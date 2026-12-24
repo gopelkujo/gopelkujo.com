@@ -355,11 +355,26 @@
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  width: 100%;
+  text-align: left;
+  font-family: inherit;
+  cursor: pointer;
   padding: 1rem;
   border-radius: 12px;
   background-color: #f5f5f4;
   border: 1px solid #ececeb;
   row-gap: 1rem;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.projectCard:hover {
+  border-color: #d4d4d2;
+  transform: translateY(-2px);
+}
+
+.projectCard:focus-visible {
+  outline: 2px solid rgb(49, 115, 237);
+  outline-offset: 2px;
 }
 
 .projectCardBody {
@@ -383,6 +398,7 @@
 }
 
 .projectCardMedia {
+  position: relative;
   width: 100%;
   aspect-ratio: 4 / 3;
   border-radius: 8px;
@@ -396,6 +412,159 @@
   object-fit: cover;
   object-position: top;
   display: block;
+}
+
+.projectCardBadge {
+  position: absolute;
+  right: 0.5rem;
+  bottom: 0.5rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: 999px;
+  background-color: rgba(17, 17, 17, 0.72);
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 500;
+  backdrop-filter: blur(4px);
+}
+
+.lightboxBackdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background-color: rgba(17, 17, 17, 0.75);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.lightboxDialog {
+  width: 100%;
+  max-width: 760px;
+  max-height: 90vh;
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  row-gap: 1rem;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+}
+
+.lightboxHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  column-gap: 1rem;
+}
+
+.lightboxTitle {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #111111;
+}
+
+.lightboxDesc {
+  margin-top: 0.2rem;
+  font-size: 13px;
+  font-weight: 300;
+  color: #666666;
+}
+
+.lightboxClose {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid #e0e0e0;
+  background-color: #ffffff;
+  color: #333333;
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s;
+}
+
+.lightboxClose:hover {
+  background-color: #f5f5f4;
+}
+
+.lightboxStage {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f5f5f4;
+  border-radius: 12px;
+  overflow: hidden;
+  min-height: 280px;
+  max-height: 62vh;
+}
+
+.lightboxImage {
+  max-width: 100%;
+  max-height: 62vh;
+  object-fit: contain;
+  display: block;
+}
+
+.lightboxNav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background-color: rgba(17, 17, 17, 0.65);
+  color: #ffffff;
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s;
+}
+
+.lightboxNav:hover {
+  background-color: rgba(17, 17, 17, 0.85);
+}
+
+.lightboxNavPrev {
+  left: 0.75rem;
+}
+
+.lightboxNavNext {
+  right: 0.75rem;
+}
+
+.lightboxClose:focus-visible,
+.lightboxNav:focus-visible {
+  outline: 2px solid rgb(49, 115, 237);
+  outline-offset: 2px;
+}
+
+.lightboxFooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  color: #666666;
+}
+
+.lightboxCaption {
+  font-weight: 400;
+}
+
+.lightboxCounter {
+  font-variant-numeric: tabular-nums;
+  font-weight: 500;
+  color: #111111;
 }
 
 .faqSection {

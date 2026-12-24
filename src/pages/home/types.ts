@@ -26,7 +26,7 @@ export interface FeaturedWork {
 export interface OtherProject {
   title: string;
   description: string;
-  cover: string;
+  images: Screenshot[];
 }
 
 export interface FaqItem {
