@@ -6,9 +6,9 @@ export const FAQS: FaqItem[] = [
     answer: "Bandung, Indonesia.",
   },
   {
-    question: "What are you exploring right now?",
+    question: "What are you currently exploring?",
     answer:
-      "Right now I'm diving into the backend side of apps — exploring backend development, databases, and servers, while also leveling up my day-to-day workflow with AI.",
+      "Right now I'm interested in making AI usage more effective for day-to-day tasks. I'm exploring practical workflows for planning, writing, reviewing, and shipping work with AI, including better prompting and agents that fit into real engineering.",
   },
   {
     question: "Are you open to new opportunities?",
