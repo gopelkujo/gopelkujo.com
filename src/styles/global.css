@@ -61,3 +61,13 @@ button {
     padding: 0.5rem 1rem;
     font-weight: bold;
 }
+
+.boot-loader {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #555555;
+    font-size: 0.8rem;
+    letter-spacing: 0.04em;
+}

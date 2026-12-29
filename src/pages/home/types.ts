@@ -20,6 +20,7 @@ export interface SelectedWork extends StoreUrls {
 
 export interface FeaturedWork {
   video: string;
+  poster: string;
   project: SelectedWork;
 }
 

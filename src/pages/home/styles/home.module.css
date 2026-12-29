@@ -816,7 +816,9 @@
 .featuredVideo {
   width: 100%;
   height: auto;
+  aspect-ratio: 9 / 16;
   display: block;
+  object-fit: cover;
   border: 1px solid #eaeaea;
   border-radius: 15px;
   background-color: #000;

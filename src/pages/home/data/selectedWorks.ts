@@ -18,6 +18,7 @@ import humanCapitalAttendanceForm from "../../../assets/images/projects/periplus
 import humanCapitalNotification from "../../../assets/images/projects/periplus-human-capital/notification.png";
 import humanCapitalProfile from "../../../assets/images/projects/periplus-human-capital/profile.png";
 import humanCapitalDemo from "../../../assets/videos/projects/periplus-human-capital/demo.mp4";
+import humanCapitalDemoPoster from "../../../assets/images/projects/periplus-human-capital/demo-poster.jpg";
 
 const PERIPLUS: SelectedWork = {
   title: "Periplus",
@@ -57,6 +58,7 @@ export const PERIPLUS_HUMAN_CAPITAL: SelectedWork = {
 
 export const FEATURED_WORK: FeaturedWork = {
   video: humanCapitalDemo,
+  poster: humanCapitalDemoPoster,
   project: PERIPLUS_HUMAN_CAPITAL,
 };
 

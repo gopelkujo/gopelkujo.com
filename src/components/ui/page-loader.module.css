@@ -1,0 +1,39 @@
+.loader {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.85rem;
+  background-color: rgb(246, 246, 246);
+  color: #555555;
+}
+
+.spinner {
+  width: 28px;
+  height: 28px;
+  border: 2px solid rgb(229, 229, 229);
+  border-top-color: #555555;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+
+.label {
+  font-size: 0.8rem;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spinner {
+    animation: none;
+    border-top-color: rgb(229, 229, 229);
+    background-color: #555555;
+  }
+}
