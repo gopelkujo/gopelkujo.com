@@ -26,7 +26,6 @@
   -webkit-box-sizing: border-box;
   z-index: 99;
   backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
 }
 
 .menuContent {
