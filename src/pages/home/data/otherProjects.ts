@@ -1,25 +1,25 @@
 import type { OtherProject } from "../types";
 
-import sayoApp1 from "../../../assets/images/projects/sayo-app/screen-1.png";
-import sayoApp2 from "../../../assets/images/projects/sayo-app/screen-2.png";
+import sayoApp1 from "../../../assets/images/projects/sayo-app/screen-1.webp";
+import sayoApp2 from "../../../assets/images/projects/sayo-app/screen-2.webp";
 import sayoApp3 from "../../../assets/images/projects/sayo-app/screen-3.png";
 import sayoApp4 from "../../../assets/images/projects/sayo-app/screen-4.png";
-import sayoApp5 from "../../../assets/images/projects/sayo-app/screen-5.png";
+import sayoApp5 from "../../../assets/images/projects/sayo-app/screen-5.webp";
 import sayoApp6 from "../../../assets/images/projects/sayo-app/screen-6.png";
-import sayoApp7 from "../../../assets/images/projects/sayo-app/screen-7.png";
+import sayoApp7 from "../../../assets/images/projects/sayo-app/screen-7.webp";
 
-import portalCargo1 from "../../../assets/images/projects/portal-cargo/screen-1.png";
-import portalCargo2 from "../../../assets/images/projects/portal-cargo/screen-2.png";
-import portalCargo3 from "../../../assets/images/projects/portal-cargo/screen-3.png";
-import portalCargo4 from "../../../assets/images/projects/portal-cargo/screen-4.png";
-import portalCargo5 from "../../../assets/images/projects/portal-cargo/screen-5.png";
+import portalCargo1 from "../../../assets/images/projects/portal-cargo/screen-1.webp";
+import portalCargo2 from "../../../assets/images/projects/portal-cargo/screen-2.webp";
+import portalCargo3 from "../../../assets/images/projects/portal-cargo/screen-3.webp";
+import portalCargo4 from "../../../assets/images/projects/portal-cargo/screen-4.webp";
+import portalCargo5 from "../../../assets/images/projects/portal-cargo/screen-5.webp";
 import portalCargo6 from "../../../assets/images/projects/portal-cargo/screen-6.png";
 
-import periplusHome from "../../../assets/images/projects/periplus/home.png";
+import periplusHome from "../../../assets/images/projects/periplus/home.webp";
 import periplusCategory from "../../../assets/images/projects/periplus/category.png";
 import periplusLogin from "../../../assets/images/projects/periplus/login.png";
-import periplusProfile from "../../../assets/images/projects/periplus/profile.png";
-import periplusBook from "../../../assets/images/projects/periplus/book.png";
+import periplusProfile from "../../../assets/images/projects/periplus/profile.webp";
+import periplusBook from "../../../assets/images/projects/periplus/book.webp";
 import periplusCart from "../../../assets/images/projects/periplus/cart.png";
 import periplusPayment from "../../../assets/images/projects/periplus/payment.png";
 import periplusTransaction from "../../../assets/images/projects/periplus/transaction.png";

@@ -1,11 +1,11 @@
 import type { FeaturedWork, SelectedWork } from "../types";
 
 import periplusIcon from "../../../assets/images/projects/periplus/icon.jpeg";
-import periplusHome from "../../../assets/images/projects/periplus/home.png";
+import periplusHome from "../../../assets/images/projects/periplus/home.webp";
 import periplusCategory from "../../../assets/images/projects/periplus/category.png";
 import periplusLogin from "../../../assets/images/projects/periplus/login.png";
-import periplusProfile from "../../../assets/images/projects/periplus/profile.png";
-import periplusBook from "../../../assets/images/projects/periplus/book.png";
+import periplusProfile from "../../../assets/images/projects/periplus/profile.webp";
+import periplusBook from "../../../assets/images/projects/periplus/book.webp";
 import periplusCart from "../../../assets/images/projects/periplus/cart.png";
 import periplusPayment from "../../../assets/images/projects/periplus/payment.png";
 import periplusTransaction from "../../../assets/images/projects/periplus/transaction.png";
